@@ -1,0 +1,5 @@
+Um cliente pode ter vários pedidos
+
+Um pedido tem vários itens
+
+Cada item representa um produto
